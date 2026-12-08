@@ -7,14 +7,6 @@
       "alg": "RS384",
       "n": "xHL4qZYnrO182GSoxiVJPlg42tdCAmwhttN_YsWkPlCNNM2R892qR1l4cCDgwRSpzMQ2QBB0_PO64aSI8qFLyiUm3DUA2_jpdW17poD4lfQDxangzi71-rOVdr3PaAfIb8CvbcgHdARjXmuDSbSikZjev5jVjC5riL5f1I4En25nbmqO5MwmAM0ym97v5MR9yQuZ9a_n4cv-37cc98nCq5oVZyncRCrBSHlFjg5EbM6rux-QrrHh_GOoYLFuevEUEjMipyUVEMgx9ja35Wdpb9Bom4u7FCvvcxJZH4gMDFhL1wwa_OIgU9ZD_W5q5Q93EKOAA62l6vag0dh28YIlsw",
       "e": "AQAB"
-    },
-    {
-      "kty": "RSA",
-      "kid": "modernmd-prod-2026-11",
-      "use": "sig",
-      "alg": "RS384",
-      "n": "2IfjbB3pPcELeuap3QqZnDovFYNU0EBdrb45pODtsgY1IjjDlrxZn3LL4cNx1P-SHT7tZjzznhSfq4FZPeba98JdaP6bRXq40SXjdkp_Ihi0gTPJz0moAYOOq3Sh6m5iZT13V6p4kR19ef7rpBm2JFldodJGxZXyemRUmSCZa_gjH3f472XES5v0_zU_uGC1fFk0Or84tF8W604GAP66wIfgaWeNBG5Fr-lWPS57f2UJ6RwJcoTIDYjCAa-98_ELZzg759VPb51ZT_btLj2a-qgrKm6NUPxaBFMmBZ1bN6c5DdM9LdStR5gAmwzfDxqwiGi8Ry5xZzC2Vb2m_GaAew",
-      "e": "AQAB"
     }
   ]
 }
